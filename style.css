@@ -1,0 +1,27 @@
+body{
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.box{
+    width: 1050px;
+    height: 100px;
+    background-color: blue;
+    animation: aumentar 5s infinite forwards ;
+}
+.container{
+    border: 4px solid blue;
+    
+}
+@keyframes aumentar{
+    0%{
+        width: 0px;
+    }
+    50%{
+        background-color: aqua;
+    }
+    100%{
+        background-color: aquamarine;
+    }
+}
